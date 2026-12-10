@@ -18,7 +18,7 @@ reponame="docmost"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/docmost/docmost
-APP_VERSION=0.96
+APP_VERSION=0.98.1
 
 # Create a new empty container image
 container=$(buildah from scratch)
